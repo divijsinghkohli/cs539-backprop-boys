@@ -1,0 +1,12 @@
+image,true_color,found,predicted_color,color_right
+LEGO-02.jpg,Red,True,Dark Red,False
+LEGO-02.jpg,Blue,True,Medium Blue,False
+LEGO-02.jpg,Black,True,Black,True
+LEGO-02.jpg,White,True,White,True
+LEGO-02.jpg,Red,False,,False
+LEGO-02.jpg,Blue,False,,False
+Old_duplo_bricks.jpg,Blue,True,Dark Bluish Gray,False
+Old_duplo_bricks.jpg,Yellow,False,,False
+Old_duplo_bricks.jpg,Red,True,Red,True
+Old_duplo_bricks.jpg,Blue,True,Medium Blue,False
+Old_duplo_bricks.jpg,Yellow,False,,False
