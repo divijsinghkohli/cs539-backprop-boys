@@ -40,7 +40,7 @@ Details, failure examples and limitations: [`final/README.md`](final/README.md).
 | [`P1/`](P1/) | Brick detector: dataset builder, training notebook, test results | Divij Kohli |
 | [`P2/`](P2/) | Shape classifier: data subset, training (runs A and B), evaluation | Isaiah Dietrich |
 | [`P3/`](P3/) | Crop step and color matcher | Khang Lam |
-| [`P4/`](P4/) | Our own test photos | Jay Dixit |
+| [`P4/`](P4/) | Inventory builder: count by part and color, draw boxes on the photo, demo notebook | Jay Dixit |
 
 ## Reproducing everything
 
