@@ -21,7 +21,7 @@ Two thresholds, both chosen on dev data only:
 
 ## Reproducing the results
 
-**End-to-end (no training needed).** Open `final/end_to_end.ipynb` in Colab and run all cells. A CPU runtime is fine and takes about a minute.
+**End-to-end (no training needed).** [Open `final/end_to_end.ipynb` in Colab](https://colab.research.google.com/github/divijsinghkohli/cs539-backprop-boys/blob/main/final/end_to_end.ipynb) and choose Runtime → Run all. A CPU runtime is fine and takes about a minute.
 It clones this repo and downloads both checkpoints from the [`weights-v1` release](https://github.com/divijsinghkohli/cs539-backprop-boys/releases/tag/weights-v1), so no Google Drive access is needed.
 It writes the files listed in `final/results/` and should match them.
 
