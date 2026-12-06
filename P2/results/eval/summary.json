@@ -1,0 +1,41 @@
+{
+  "main_run": "B_mix",
+  "n_test_photos": 1569,
+  "n_dev_photos": 1564,
+  "cutoff": 0.8,
+  "cutoff_on_test": {
+    "cutoff": 0.8,
+    "kept": 0.8234544295729764,
+    "accuracy_of_kept": 0.9659442724458205
+  },
+  "runs": {
+    "A_renders": {
+      "dev_top1": 0.4942,
+      "top1": 0.4831,
+      "top1_low": 0.4585,
+      "top1_high": 0.5078,
+      "top3": 0.7693,
+      "mean_per_part": 0.5258,
+      "best_epoch": 12,
+      "errors": {
+        "same size, different type": 60,
+        "same type, different size": 282,
+        "other": 469
+      }
+    },
+    "B_mix": {
+      "dev_top1": 0.8977,
+      "top1": 0.8923,
+      "top1_low": 0.876,
+      "top1_high": 0.9067,
+      "top3": 0.9751,
+      "mean_per_part": 0.8704,
+      "best_epoch": 14,
+      "errors": {
+        "same size, different type": 13,
+        "same type, different size": 94,
+        "other": 62
+      }
+    }
+  }
+}

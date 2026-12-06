@@ -1,0 +1,95 @@
+true_idx,pred_idx,photos,true,predicted_as,true_test_photos,group
+37,18,11,3460 1x8 Plate,3666 1x6 Plate,26,"same type, different size"
+15,26,11,2431 1x4 Tile,87079 2x4 Tile,84,"same type, different size"
+18,24,8,3666 1x6 Plate,3795 2x6 Plate,38,"same type, different size"
+26,22,8,87079 2x4 Tile,3068 2x2 Tile,90,"same type, different size"
+21,36,6,3010 1x4 Brick,3622 1x3 Brick,33,"same type, different size"
+4,26,5,3069 1x2 Tile,87079 2x4 Tile,103,"same type, different size"
+15,32,5,2431 1x4 Tile,63864 1x3 Tile,84,"same type, different size"
+33,15,5,6636 1x6 Tile,2431 1x4 Tile,24,"same type, different size"
+36,12,4,3622 1x3 Brick,3004 1x2 Brick,33,"same type, different size"
+9,10,4,54200 30deg 1x1x2/3 Slope (Cheese),3070 1x1 Tile,62,other
+14,20,3,11477 2x1x2/3 Curved,15068 2x2x2/3 Curved,35,other
+32,15,3,63864 1x3 Tile,2431 1x4 Tile,18,"same type, different size"
+5,16,2,3710 1x4 Plate,3623 1x3 Plate,21,"same type, different size"
+10,9,2,3070 1x1 Tile,54200 30deg 1x1x2/3 Slope (Cheese),6,other
+15,19,2,2431 1x4 Tile,85984 30deg 1x2x2/3 Slope,84,other
+19,9,2,85984 30deg 1x2x2/3 Slope,54200 30deg 1x1x2/3 Slope (Cheese),69,other
+21,31,2,3010 1x4 Brick,3001 2x4 Brick,33,"same type, different size"
+35,42,2,"87087 1x1 Brick, Stud 1-Side",3040 45deg 2x1 Slope,31,other
+34,1,2,"24866 1x1 Flower, 5-Petals","6141 1x1 Plate, Round",7,other
+42,8,2,3040 45deg 2x1 Slope,3005 1x1 Brick,42,other
+21,5,2,3010 1x4 Brick,3710 1x4 Plate,33,"same size, different type"
+4,22,2,3069 1x2 Tile,3068 2x2 Tile,103,"same type, different size"
+7,31,2,3020 2x4 Plate,3001 2x4 Brick,25,"same size, different type"
+12,0,2,3004 1x2 Brick,3023 1x2 Plate,26,"same size, different type"
+15,5,2,2431 1x4 Tile,3710 1x4 Plate,84,"same size, different type"
+15,0,2,2431 1x4 Tile,3023 1x2 Plate,84,other
+4,20,1,3069 1x2 Tile,15068 2x2x2/3 Curved,103,other
+1,2,1,"6141 1x1 Plate, Round","98138 1x1 Tile, Round",46,other
+0,19,1,3023 1x2 Plate,85984 30deg 1x2x2/3 Slope,23,other
+0,43,1,3023 1x2 Plate,"99207 2x2 Bracket, Inverted",23,other
+15,13,1,2431 1x4 Tile,15573 1x2 Jumper,84,other
+15,4,1,2431 1x4 Tile,3069 1x2 Tile,84,"same type, different size"
+11,38,1,3022 2x2 Plate,"33909 2x2, 2-Studs Edge",22,other
+12,8,1,3004 1x2 Brick,3005 1x1 Brick,26,"same type, different size"
+8,35,1,3005 1x1 Brick,"87087 1x1 Brick, Stud 1-Side",65,other
+10,4,1,3070 1x1 Tile,3069 1x2 Tile,6,"same type, different size"
+11,22,1,3022 2x2 Plate,3068 2x2 Tile,22,"same size, different type"
+11,23,1,3022 2x2 Plate,3003 2x2 Brick,22,"same size, different type"
+8,9,1,3005 1x1 Brick,54200 30deg 1x1x2/3 Slope (Cheese),65,other
+4,19,1,3069 1x2 Tile,85984 30deg 1x2x2/3 Slope,103,other
+3,44,1,3024 1x1 Plate,"15712 1x1 Plate w/ Clip, Top",9,other
+4,32,1,3069 1x2 Tile,63864 1x3 Tile,103,"same type, different size"
+5,18,1,3710 1x4 Plate,3666 1x6 Plate,21,"same type, different size"
+5,21,1,3710 1x4 Plate,3010 1x4 Brick,21,"same size, different type"
+5,36,1,3710 1x4 Plate,3622 1x3 Brick,21,other
+5,49,1,3710 1x4 Plate,3009 1x6 Brick,21,other
+19,4,1,85984 30deg 1x2x2/3 Slope,3069 1x2 Tile,69,other
+18,49,1,3666 1x6 Plate,3009 1x6 Brick,38,"same size, different type"
+18,39,1,3666 1x6 Plate,"2412 1x2 Tile, Grille",38,other
+18,21,1,3666 1x6 Plate,3010 1x4 Brick,38,other
+17,11,1,3021 2x3 Plate,3022 2x2 Plate,50,"same type, different size"
+22,9,1,3068 2x2 Tile,54200 30deg 1x1x2/3 Slope (Cheese),43,other
+21,49,1,3010 1x4 Brick,3009 1x6 Brick,33,"same type, different size"
+20,3,1,15068 2x2x2/3 Curved,3024 1x1 Plate,60,other
+23,12,1,3003 2x2 Brick,3004 1x2 Brick,44,"same type, different size"
+22,29,1,3068 2x2 Tile,87580 2x2 Jumper,43,other
+18,5,1,3666 1x6 Plate,3710 1x4 Plate,38,"same type, different size"
+16,0,1,3623 1x3 Plate,3023 1x2 Plate,8,"same type, different size"
+16,26,1,3623 1x3 Plate,87079 2x4 Tile,8,other
+15,46,1,2431 1x4 Tile,24246 1x1 Tile w/ Rounded End,84,other
+15,33,1,2431 1x4 Tile,6636 1x6 Tile,84,"same type, different size"
+15,25,1,2431 1x4 Tile,3062 1x1 Round Brick,84,other
+32,4,1,63864 1x3 Tile,3069 1x2 Tile,18,"same type, different size"
+31,26,1,3001 2x4 Brick,87079 2x4 Tile,33,"same size, different type"
+31,23,1,3001 2x4 Brick,3003 2x2 Brick,33,"same type, different size"
+30,1,1,85861 1x1 Round Plate w/ Hole,"6141 1x1 Plate, Round",11,other
+26,17,1,87079 2x4 Tile,3021 2x3 Plate,90,other
+26,32,1,87079 2x4 Tile,63864 1x3 Tile,90,"same type, different size"
+35,8,1,"87087 1x1 Brick, Stud 1-Side",3005 1x1 Brick,31,other
+33,32,1,6636 1x6 Tile,63864 1x3 Tile,24,"same type, different size"
+36,0,1,3622 1x3 Brick,3023 1x2 Plate,33,other
+36,21,1,3622 1x3 Brick,3010 1x4 Brick,33,"same type, different size"
+37,24,1,3460 1x8 Plate,3795 2x6 Plate,26,"same type, different size"
+37,33,1,3460 1x8 Plate,6636 1x6 Tile,26,other
+37,47,1,3460 1x8 Plate,3034 2x8 Plate,26,"same type, different size"
+39,4,1,"2412 1x2 Tile, Grille",3069 1x2 Tile,20,other
+39,10,1,"2412 1x2 Tile, Grille",3070 1x1 Tile,20,other
+32,19,1,63864 1x3 Tile,85984 30deg 1x2x2/3 Slope,18,other
+40,12,1,"11211 1x2 Brick, Studs 1-Side",3004 1x2 Brick,5,other
+42,20,1,3040 45deg 2x1 Slope,15068 2x2x2/3 Curved,42,other
+43,12,1,"99207 2x2 Bracket, Inverted",3004 1x2 Brick,6,other
+44,35,1,"15712 1x1 Plate w/ Clip, Top","87087 1x1 Brick, Stud 1-Side",8,other
+44,39,1,"15712 1x1 Plate w/ Clip, Top","2412 1x2 Tile, Grille",8,other
+45,5,1,"41740 1x4, 2-Studs Ends",3710 1x4 Plate,34,other
+45,16,1,"41740 1x4, 2-Studs Ends",3623 1x3 Plate,34,other
+45,31,1,"41740 1x4, 2-Studs Ends",3001 2x4 Brick,34,other
+45,36,1,"41740 1x4, 2-Studs Ends",3622 1x3 Brick,34,other
+45,42,1,"41740 1x4, 2-Studs Ends",3040 45deg 2x1 Slope,34,other
+47,24,1,3034 2x8 Plate,3795 2x6 Plate,2,"same type, different size"
+48,25,1,3941 2x2 Round Brick,3062 1x1 Round Brick,51,other
+49,21,1,3009 1x6 Brick,3010 1x4 Brick,27,"same type, different size"
+49,24,1,3009 1x6 Brick,3795 2x6 Plate,27,other
+49,31,1,3009 1x6 Brick,3001 2x4 Brick,27,"same type, different size"
+49,36,1,3009 1x6 Brick,3622 1x3 Brick,27,"same type, different size"

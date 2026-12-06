@@ -1,0 +1,24 @@
+,A_renders,B_mix
+RUN,A_renders,B_mix
+TRAIN_DATA,renders,mix
+PER_CLASS,400,400
+n_classes,50,50
+PHASE1_EPOCHS,5,5
+PHASE2_EPOCHS,10,10
+LR_PHASE1,0.001,0.001
+LR_PHASE2,0.0001,0.0001
+WEIGHT_DECAY,0.0001,0.0001
+BATCH_SIZE,64,64
+SEED,539,539
+SMOKE_TEST,False,False
+optimizer,AdamW,AdamW
+phase2_schedule,cosine,cosine
+loss,cross-entropy,cross-entropy
+mixed_precision,True,True
+weights,ResNet50 IMAGENET1K_V2,ResNet50 IMAGENET1K_V2
+n_train_images,20000,20000
+n_train_real_photos,0,7206
+real_share,0.0,0.3603
+n_dev_photos,1564,1564
+device,Tesla T4,Tesla T4
+torch,2.14.1+cu130,2.14.1+cu130

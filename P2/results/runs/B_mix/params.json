@@ -1,0 +1,17 @@
+{
+  "phase1": {
+    "trainable_layers": [
+      "fc"
+    ],
+    "trainable_params": 102450,
+    "frozen_params": 23508032
+  },
+  "phase2": {
+    "trainable_layers": [
+      "layer4",
+      "fc"
+    ],
+    "trainable_params": 15067186,
+    "frozen_params": 8543296
+  }
+}
